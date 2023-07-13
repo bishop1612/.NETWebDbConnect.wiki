@@ -1,3 +1,3 @@
 <img width="817" alt="Screenshot 2023-07-13 at 11 42 09 PM" src="https://github.com/bishop1612/.NETWebDbConnect/assets/8114521/c6995fea-1727-40a1-8f32-81f4e39d2df9">
 
-This is the first diagram explaining the different components of the web service. I uses mvc framework, but you can deduce into object-class relationship which is standard OOP. I will be reiterating and changing depending on where the scope goes. Most of this concepts change based on requirement. 
+This is the first diagram explaining the different components of the web service. It uses mvc framework, but you can deduce it into object-class relationship which is standard OOP. I will be reiterating and changing depending on where the scope goes. Most of this concepts change based on requirement. 
